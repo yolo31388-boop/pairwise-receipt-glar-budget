@@ -1,0 +1,14 @@
+{
+  "file": "1097-receipt.jpg",
+  "source_dataset": "Zenodo record 13633335 - A labeled dataset of hand-captured images of restaurant receipts",
+  "source_url": "https://zenodo.org/records/13633335",
+  "source_file": "Dataset/1097-receipt.jpg",
+  "tags": [
+    "blur",
+    "out-of-focus",
+    "dark"
+  ],
+  "note": "严重失焦模糊且偏暗，对应小字糊化场景",
+  "width": 562,
+  "height": 1000
+}

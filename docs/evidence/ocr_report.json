@@ -1,0 +1,732 @@
+{
+  "elapsed_s": 14.3,
+  "rows": [
+    {
+      "file": "1000-receipt.jpg",
+      "tags": [
+        "angle",
+        "handheld",
+        "normal"
+      ],
+      "label": 0,
+      "ocr_seconds": 1.8,
+      "lines_before": 24,
+      "lines_after": 24,
+      "conf_before": 0.812,
+      "conf_after": 0.815,
+      "word_recall_before": 1.0,
+      "word_recall_after": 0.909,
+      "amount_before": {
+        "expected": 5,
+        "hit": 4,
+        "items": [
+          {
+            "amount": "3.00",
+            "found": true
+          },
+          {
+            "amount": "4.68",
+            "found": true
+          },
+          {
+            "amount": "45.90",
+            "found": false
+          },
+          {
+            "amount": "51.90",
+            "found": true
+          },
+          {
+            "amount": "56.58",
+            "found": true
+          }
+        ]
+      },
+      "amount_after": {
+        "expected": 5,
+        "hit": 4,
+        "items": [
+          {
+            "amount": "3.00",
+            "found": true
+          },
+          {
+            "amount": "4.68",
+            "found": true
+          },
+          {
+            "amount": "45.90",
+            "found": false
+          },
+          {
+            "amount": "51.90",
+            "found": true
+          },
+          {
+            "amount": "56.58",
+            "found": true
+          }
+        ]
+      }
+    },
+    {
+      "file": "1016-receipt.jpg",
+      "tags": [
+        "glare",
+        "reflection",
+        "curved",
+        "angle"
+      ],
+      "label": 0,
+      "ocr_seconds": 1.7,
+      "lines_before": 27,
+      "lines_after": 27,
+      "conf_before": 0.836,
+      "conf_after": 0.832,
+      "word_recall_before": 0.781,
+      "word_recall_after": 0.812,
+      "amount_before": {
+        "expected": 9,
+        "hit": 8,
+        "items": [
+          {
+            "amount": "2.82",
+            "found": true
+          },
+          {
+            "amount": "32.70",
+            "found": true
+          },
+          {
+            "amount": "35.52",
+            "found": true
+          },
+          {
+            "amount": "4.25",
+            "found": false
+          },
+          {
+            "amount": "5.25",
+            "found": true
+          },
+          {
+            "amount": "516.35",
+            "found": true
+          },
+          {
+            "amount": "776.05",
+            "found": true
+          },
+          {
+            "amount": "8.75",
+            "found": true
+          },
+          {
+            "amount": "9.95",
+            "found": true
+          }
+        ]
+      },
+      "amount_after": {
+        "expected": 9,
+        "hit": 8,
+        "items": [
+          {
+            "amount": "2.82",
+            "found": true
+          },
+          {
+            "amount": "32.70",
+            "found": true
+          },
+          {
+            "amount": "35.52",
+            "found": true
+          },
+          {
+            "amount": "4.25",
+            "found": false
+          },
+          {
+            "amount": "5.25",
+            "found": true
+          },
+          {
+            "amount": "516.35",
+            "found": true
+          },
+          {
+            "amount": "776.05",
+            "found": true
+          },
+          {
+            "amount": "8.75",
+            "found": true
+          },
+          {
+            "amount": "9.95",
+            "found": true
+          }
+        ]
+      }
+    },
+    {
+      "file": "1032-receipt.jpg",
+      "tags": [
+        "baseline",
+        "clear",
+        "flat"
+      ],
+      "label": 0,
+      "ocr_seconds": 1.9,
+      "lines_before": 26,
+      "lines_after": 26,
+      "conf_before": 0.781,
+      "conf_after": 0.781,
+      "word_recall_before": 0.852,
+      "word_recall_after": 0.852,
+      "amount_before": {
+        "expected": 3,
+        "hit": 3,
+        "items": [
+          {
+            "amount": "1.19",
+            "found": true
+          },
+          {
+            "amount": "5.75",
+            "found": true
+          },
+          {
+            "amount": "9.50",
+            "found": true
+          }
+        ]
+      },
+      "amount_after": {
+        "expected": 3,
+        "hit": 3,
+        "items": [
+          {
+            "amount": "1.19",
+            "found": true
+          },
+          {
+            "amount": "5.75",
+            "found": true
+          },
+          {
+            "amount": "9.50",
+            "found": true
+          }
+        ]
+      }
+    },
+    {
+      "file": "1048-receipt.jpg",
+      "tags": [
+        "dark",
+        "low-contrast",
+        "backlit-like"
+      ],
+      "label": 5,
+      "ocr_seconds": 2.0,
+      "lines_before": 36,
+      "lines_after": 35,
+      "conf_before": 0.816,
+      "conf_after": 0.838,
+      "word_recall_before": 0.976,
+      "word_recall_after": 0.976,
+      "amount_before": {
+        "expected": 6,
+        "hit": 5,
+        "items": [
+          {
+            "amount": "27.95",
+            "found": true
+          },
+          {
+            "amount": "3.65",
+            "found": true
+          },
+          {
+            "amount": "38.75",
+            "found": false
+          },
+          {
+            "amount": "8.50",
+            "found": true
+          },
+          {
+            "amount": "82.95",
+            "found": true
+          },
+          {
+            "amount": "91.45",
+            "found": true
+          }
+        ]
+      },
+      "amount_after": {
+        "expected": 6,
+        "hit": 5,
+        "items": [
+          {
+            "amount": "27.95",
+            "found": true
+          },
+          {
+            "amount": "3.65",
+            "found": true
+          },
+          {
+            "amount": "38.75",
+            "found": false
+          },
+          {
+            "amount": "8.50",
+            "found": true
+          },
+          {
+            "amount": "82.95",
+            "found": true
+          },
+          {
+            "amount": "91.45",
+            "found": true
+          }
+        ]
+      }
+    },
+    {
+      "file": "1097-receipt.jpg",
+      "tags": [
+        "blur",
+        "out-of-focus",
+        "dark"
+      ],
+      "label": 0,
+      "ocr_seconds": 2.1,
+      "lines_before": 38,
+      "lines_after": 38,
+      "conf_before": 0.789,
+      "conf_after": 0.775,
+      "word_recall_before": 0.941,
+      "word_recall_after": 0.853,
+      "amount_before": {
+        "expected": 8,
+        "hit": 8,
+        "items": [
+          {
+            "amount": "0.13",
+            "found": true
+          },
+          {
+            "amount": "1.06",
+            "found": true
+          },
+          {
+            "amount": "1.89",
+            "found": true
+          },
+          {
+            "amount": "12.06",
+            "found": true
+          },
+          {
+            "amount": "13.12",
+            "found": true
+          },
+          {
+            "amount": "13.25",
+            "found": true
+          },
+          {
+            "amount": "3.78",
+            "found": true
+          },
+          {
+            "amount": "8.28",
+            "found": true
+          }
+        ]
+      },
+      "amount_after": {
+        "expected": 8,
+        "hit": 8,
+        "items": [
+          {
+            "amount": "0.13",
+            "found": true
+          },
+          {
+            "amount": "1.06",
+            "found": true
+          },
+          {
+            "amount": "1.89",
+            "found": true
+          },
+          {
+            "amount": "12.06",
+            "found": true
+          },
+          {
+            "amount": "13.12",
+            "found": true
+          },
+          {
+            "amount": "13.25",
+            "found": true
+          },
+          {
+            "amount": "3.78",
+            "found": true
+          },
+          {
+            "amount": "8.28",
+            "found": true
+          }
+        ]
+      }
+    },
+    {
+      "file": "1145-receipt.jpg",
+      "tags": [
+        "color_cast",
+        "warm-yellow",
+        "angle"
+      ],
+      "label": 0,
+      "ocr_seconds": 1.4,
+      "lines_before": 30,
+      "lines_after": 29,
+      "conf_before": 0.819,
+      "conf_after": 0.816,
+      "word_recall_before": 0.593,
+      "word_recall_after": 0.63,
+      "amount_before": {
+        "expected": 11,
+        "hit": 11,
+        "items": [
+          {
+            "amount": "0.00",
+            "found": true
+          },
+          {
+            "amount": "0.25",
+            "found": true
+          },
+          {
+            "amount": "13.25",
+            "found": true
+          },
+          {
+            "amount": "13.52",
+            "found": true
+          },
+          {
+            "amount": "13.95",
+            "found": true
+          },
+          {
+            "amount": "14.95",
+            "found": true
+          },
+          {
+            "amount": "3.38",
+            "found": true
+          },
+          {
+            "amount": "4.27",
+            "found": true
+          },
+          {
+            "amount": "4.95",
+            "found": true
+          },
+          {
+            "amount": "60.87",
+            "found": true
+          },
+          {
+            "amount": "65.14",
+            "found": true
+          }
+        ]
+      },
+      "amount_after": {
+        "expected": 11,
+        "hit": 10,
+        "items": [
+          {
+            "amount": "0.00",
+            "found": true
+          },
+          {
+            "amount": "0.25",
+            "found": true
+          },
+          {
+            "amount": "13.25",
+            "found": true
+          },
+          {
+            "amount": "13.52",
+            "found": true
+          },
+          {
+            "amount": "13.95",
+            "found": true
+          },
+          {
+            "amount": "14.95",
+            "found": true
+          },
+          {
+            "amount": "3.38",
+            "found": true
+          },
+          {
+            "amount": "4.27",
+            "found": true
+          },
+          {
+            "amount": "4.95",
+            "found": true
+          },
+          {
+            "amount": "60.87",
+            "found": true
+          },
+          {
+            "amount": "65.14",
+            "found": false
+          }
+        ]
+      }
+    },
+    {
+      "file": "1162-receipt.jpg",
+      "tags": [
+        "angle",
+        "dark-table",
+        "soft-blur"
+      ],
+      "label": 5,
+      "ocr_seconds": 1.9,
+      "lines_before": 42,
+      "lines_after": 41,
+      "conf_before": 0.806,
+      "conf_after": 0.816,
+      "word_recall_before": 0.939,
+      "word_recall_after": 0.909,
+      "amount_before": {
+        "expected": 14,
+        "hit": 14,
+        "items": [
+          {
+            "amount": "10.00",
+            "found": true
+          },
+          {
+            "amount": "11.00",
+            "found": true
+          },
+          {
+            "amount": "12.00",
+            "found": true
+          },
+          {
+            "amount": "13.00",
+            "found": true
+          },
+          {
+            "amount": "16.00",
+            "found": true
+          },
+          {
+            "amount": "17.00",
+            "found": true
+          },
+          {
+            "amount": "18.00",
+            "found": true
+          },
+          {
+            "amount": "24.72",
+            "found": true
+          },
+          {
+            "amount": "28.00",
+            "found": true
+          },
+          {
+            "amount": "309.00",
+            "found": true
+          },
+          {
+            "amount": "333.72",
+            "found": true
+          },
+          {
+            "amount": "38.00",
+            "found": true
+          },
+          {
+            "amount": "6.00",
+            "found": true
+          },
+          {
+            "amount": "90.00",
+            "found": true
+          }
+        ]
+      },
+      "amount_after": {
+        "expected": 14,
+        "hit": 14,
+        "items": [
+          {
+            "amount": "10.00",
+            "found": true
+          },
+          {
+            "amount": "11.00",
+            "found": true
+          },
+          {
+            "amount": "12.00",
+            "found": true
+          },
+          {
+            "amount": "13.00",
+            "found": true
+          },
+          {
+            "amount": "16.00",
+            "found": true
+          },
+          {
+            "amount": "17.00",
+            "found": true
+          },
+          {
+            "amount": "18.00",
+            "found": true
+          },
+          {
+            "amount": "24.72",
+            "found": true
+          },
+          {
+            "amount": "28.00",
+            "found": true
+          },
+          {
+            "amount": "309.00",
+            "found": true
+          },
+          {
+            "amount": "333.72",
+            "found": true
+          },
+          {
+            "amount": "38.00",
+            "found": true
+          },
+          {
+            "amount": "6.00",
+            "found": true
+          },
+          {
+            "amount": "90.00",
+            "found": true
+          }
+        ]
+      }
+    },
+    {
+      "file": "1178-receipt.jpg",
+      "tags": [
+        "dark",
+        "low-light",
+        "small-text"
+      ],
+      "label": 3,
+      "ocr_seconds": 1.5,
+      "lines_before": 23,
+      "lines_after": 22,
+      "conf_before": 0.821,
+      "conf_after": 0.799,
+      "word_recall_before": 0.667,
+      "word_recall_after": 0.567,
+      "amount_before": {
+        "expected": 6,
+        "hit": 6,
+        "items": [
+          {
+            "amount": "0.91",
+            "found": true
+          },
+          {
+            "amount": "11.00",
+            "found": true
+          },
+          {
+            "amount": "11.91",
+            "found": true
+          },
+          {
+            "amount": "2.00",
+            "found": true
+          },
+          {
+            "amount": "3.50",
+            "found": true
+          },
+          {
+            "amount": "5.50",
+            "found": true
+          }
+        ]
+      },
+      "amount_after": {
+        "expected": 6,
+        "hit": 6,
+        "items": [
+          {
+            "amount": "0.91",
+            "found": true
+          },
+          {
+            "amount": "11.00",
+            "found": true
+          },
+          {
+            "amount": "11.91",
+            "found": true
+          },
+          {
+            "amount": "2.00",
+            "found": true
+          },
+          {
+            "amount": "3.50",
+            "found": true
+          },
+          {
+            "amount": "5.50",
+            "found": true
+          }
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "amount_hit_before": 59,
+    "amount_expected": 62,
+    "amount_hit_after": 58,
+    "amount_expected_after": 62
+  }
+}

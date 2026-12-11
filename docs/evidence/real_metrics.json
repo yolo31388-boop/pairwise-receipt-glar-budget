@@ -1,0 +1,123 @@
+[
+  {
+    "file": "1000-receipt",
+    "label": 0,
+    "category": "enhance",
+    "tags": [
+      "angle",
+      "handheld",
+      "normal"
+    ],
+    "spread_before": 216.0,
+    "spread_after": 229.0,
+    "focus_before": 4171.14,
+    "focus_after": 27467.75,
+    "qr": false
+  },
+  {
+    "file": "1016-receipt",
+    "label": 0,
+    "category": "enhance",
+    "tags": [
+      "glare",
+      "reflection",
+      "curved",
+      "angle"
+    ],
+    "spread_before": 235.0,
+    "spread_after": 230.0,
+    "focus_before": 7988.15,
+    "focus_after": 24760.66,
+    "qr": false
+  },
+  {
+    "file": "1032-receipt",
+    "label": 0,
+    "category": "enhance",
+    "tags": [
+      "baseline",
+      "clear",
+      "flat"
+    ],
+    "spread_before": 196.0,
+    "spread_after": 255.0,
+    "focus_before": 7647.65,
+    "focus_after": 24249.73,
+    "qr": false
+  },
+  {
+    "file": "1048-receipt",
+    "label": 5,
+    "category": "color_cast",
+    "tags": [
+      "dark",
+      "low-contrast",
+      "backlit-like"
+    ],
+    "spread_before": 239.0,
+    "spread_after": 238.0,
+    "focus_before": 13777.31,
+    "focus_after": 26937.25,
+    "qr": false
+  },
+  {
+    "file": "1097-receipt",
+    "label": 0,
+    "category": "enhance",
+    "tags": [
+      "blur",
+      "out-of-focus",
+      "dark"
+    ],
+    "spread_before": 215.0,
+    "spread_after": 249.0,
+    "focus_before": 14837.08,
+    "focus_after": 32519.34,
+    "qr": false
+  },
+  {
+    "file": "1145-receipt",
+    "label": 0,
+    "category": "enhance",
+    "tags": [
+      "color_cast",
+      "warm-yellow",
+      "angle"
+    ],
+    "spread_before": 166.0,
+    "spread_after": 255.0,
+    "focus_before": 27073.42,
+    "focus_after": 115821.79,
+    "qr": false
+  },
+  {
+    "file": "1162-receipt",
+    "label": 5,
+    "category": "color_cast",
+    "tags": [
+      "angle",
+      "dark-table",
+      "soft-blur"
+    ],
+    "spread_before": 168.0,
+    "spread_after": 255.0,
+    "focus_before": 7793.51,
+    "focus_after": 35004.7,
+    "qr": false
+  },
+  {
+    "file": "1178-receipt",
+    "label": 3,
+    "category": "over_enhanced",
+    "tags": [
+      "dark",
+      "low-light",
+      "small-text"
+    ],
+    "spread_before": 113.0,
+    "spread_after": 255.0,
+    "focus_before": 7551.33,
+    "focus_after": 108304.07,
+    "qr": false
+  }
+]

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+*.log
+# 运行产物（自检/演示生成的证据图与指标），由 artifacts/ 与运行目录承载
+artifacts/selfcheck/
+artifacts/demo/
+artifacts/real/

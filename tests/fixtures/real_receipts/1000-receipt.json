@@ -1,0 +1,14 @@
+{
+  "file": "1000-receipt.jpg",
+  "source_dataset": "Zenodo record 13633335 - A labeled dataset of hand-captured images of restaurant receipts",
+  "source_url": "https://zenodo.org/records/13633335",
+  "source_file": "Dataset/1000-receipt.jpg",
+  "tags": [
+    "angle",
+    "handheld",
+    "normal"
+  ],
+  "note": "手持轻微倾斜、光照正常的小票",
+  "width": 750,
+  "height": 1000
+}

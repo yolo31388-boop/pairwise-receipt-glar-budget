@@ -1,0 +1,115 @@
+[
+  {
+    "file": "1000-receipt.jpg",
+    "source_dataset": "Zenodo record 13633335 - A labeled dataset of hand-captured images of restaurant receipts",
+    "source_url": "https://zenodo.org/records/13633335",
+    "source_file": "Dataset/1000-receipt.jpg",
+    "tags": [
+      "angle",
+      "handheld",
+      "normal"
+    ],
+    "note": "手持轻微倾斜、光照正常的小票",
+    "width": 750,
+    "height": 1000
+  },
+  {
+    "file": "1016-receipt.jpg",
+    "source_dataset": "Zenodo record 13633335 - A labeled dataset of hand-captured images of restaurant receipts",
+    "source_url": "https://zenodo.org/records/13633335",
+    "source_file": "Dataset/1016-receipt.jpg",
+    "tags": [
+      "glare",
+      "reflection",
+      "curved",
+      "angle"
+    ],
+    "note": "弧形卷曲小票，右下有塑封反光",
+    "width": 750,
+    "height": 1000
+  },
+  {
+    "file": "1032-receipt.jpg",
+    "source_dataset": "Zenodo record 13633335 - A labeled dataset of hand-captured images of restaurant receipts",
+    "source_url": "https://zenodo.org/records/13633335",
+    "source_file": "Dataset/1032-receipt.jpg",
+    "tags": [
+      "baseline",
+      "clear",
+      "flat"
+    ],
+    "note": "平铺、光照均匀、红色印刷的清晰票据",
+    "width": 750,
+    "height": 1000
+  },
+  {
+    "file": "1048-receipt.jpg",
+    "source_dataset": "Zenodo record 13633335 - A labeled dataset of hand-captured images of restaurant receipts",
+    "source_url": "https://zenodo.org/records/13633335",
+    "source_file": "Dataset/1048-receipt.jpg",
+    "tags": [
+      "dark",
+      "low-contrast",
+      "backlit-like"
+    ],
+    "note": "深色木桌背景，票据偏暗、反差低",
+    "width": 750,
+    "height": 1000
+  },
+  {
+    "file": "1097-receipt.jpg",
+    "source_dataset": "Zenodo record 13633335 - A labeled dataset of hand-captured images of restaurant receipts",
+    "source_url": "https://zenodo.org/records/13633335",
+    "source_file": "Dataset/1097-receipt.jpg",
+    "tags": [
+      "blur",
+      "out-of-focus",
+      "dark"
+    ],
+    "note": "严重失焦模糊且偏暗，对应小字糊化场景",
+    "width": 562,
+    "height": 1000
+  },
+  {
+    "file": "1145-receipt.jpg",
+    "source_dataset": "Zenodo record 13633335 - A labeled dataset of hand-captured images of restaurant receipts",
+    "source_url": "https://zenodo.org/records/13633335",
+    "source_file": "Dataset/1145-receipt.jpg",
+    "tags": [
+      "color_cast",
+      "warm-yellow",
+      "angle"
+    ],
+    "note": "暖黄灯光下整体偏黄、带角度",
+    "width": 337,
+    "height": 450
+  },
+  {
+    "file": "1178-receipt.jpg",
+    "source_dataset": "Zenodo record 13633335 - A labeled dataset of hand-captured images of restaurant receipts",
+    "source_url": "https://zenodo.org/records/13633335",
+    "source_file": "Dataset/1178-receipt.jpg",
+    "tags": [
+      "dark",
+      "low-light",
+      "small-text"
+    ],
+    "note": "弱光欠曝、字号小，整体偏暗",
+    "width": 338,
+    "height": 450
+  },
+  {
+    "file": "1162-receipt.jpg",
+    "source_dataset": "Zenodo record 13633335 - A labeled dataset of hand-captured images of restaurant receipts",
+    "source_url": "https://zenodo.org/records/13633335",
+    "source_file": "Dataset/1162-receipt.jpg",
+    "tags": [
+      "angle",
+      "dark-table",
+      "soft-blur"
+    ],
+    "note": "深色桌面、倾斜且略虚",
+    "width": 750,
+    "height": 1000
+  }
+]

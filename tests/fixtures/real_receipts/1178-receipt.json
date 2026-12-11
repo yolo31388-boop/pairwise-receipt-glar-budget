@@ -1,0 +1,14 @@
+{
+  "file": "1178-receipt.jpg",
+  "source_dataset": "Zenodo record 13633335 - A labeled dataset of hand-captured images of restaurant receipts",
+  "source_url": "https://zenodo.org/records/13633335",
+  "source_file": "Dataset/1178-receipt.jpg",
+  "tags": [
+    "dark",
+    "low-light",
+    "small-text"
+  ],
+  "note": "弱光欠曝、字号小，整体偏暗",
+  "width": 338,
+  "height": 450
+}
